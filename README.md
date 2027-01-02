@@ -3,7 +3,7 @@
 > **Direct3D 11과 Dear ImGui 기반의 자체 3D 게임 엔진 및 통합 에디터**  
 > 씬 에디팅, 기즈모 조작, 컴포넌트 아키텍처, 스켈레탈 애니메이션 상태 머신, C++ 스크립트 핫 리로드(Hot Reload), UI 디자이너, `game.pak` 리소스 패킹, Windows(`.exe`)·WebGL2 빌드, CLI 자동 테스트까지 하나의 워크플로우로 통합한 엔진 프로젝트입니다.
 
-<img width="1616" height="939" alt="engine_screenshot" src="https://github.com/user-attachments/assets/9a565417-d44a-4aca-aec5-a4dee8508273" />
+<img width="1616" height="939" alt="engine_screenshot" src="https://github.com/user-attachments/assets/182c36ee-e1e0-435e-a2b2-535103480665" />
 
 ---
 
